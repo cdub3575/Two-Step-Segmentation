@@ -16,7 +16,7 @@ Extraction from raw imagesn creating tiff images
 
  
 
-To segment with Mesmer: 
+## Segmentation with Mesmer
 
 steinbock segment deepcell –minmax 
 
@@ -26,11 +26,11 @@ Environnement
 
  
 
-Create a virtual environment and install Cellpose in it. 
+## Create a virtual environment and install Cellpose in it. 
 
 Ours: Python 3.9.20 and Cellpose 3.0 
 
-Cellpose Segmentation 
+## Cellpose Segmentation 
 
  
 
@@ -48,7 +48,7 @@ Optional: is when you visualize the masks on your images*, you think the cells a
 
 ImageJ, BIOP plugin -> Image Analysis -> ROIs -> Label Images to ROIs and add the created ROIs  
 
-Merging  
+## Merging  
 
 Change the name of the “masks” folder into masks_Mesmer 
 
@@ -66,7 +66,7 @@ Faire code merging propre
 
 Make sure your new masks from the merging are in a folder named masks, so the STeinbock pipeline will extract the information on the cell based level from these masks.  
 
-Extract individual cell informations  
+## Extract individual cell informations  
 
  Object measurement 
 
@@ -82,4 +82,4 @@ End of Steinbock
 
  
 
-ImcRtools to analyse 
+## ImcRtools to analyse 
