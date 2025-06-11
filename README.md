@@ -14,9 +14,9 @@ To install Steinbock, please refer to the website: https://bodenmillergroup.gith
 Follow the Steinbock instructions. Create the pannel : 
 ```steinbock preprocess imc panel```
 
-After the "steinbock preprocess imc panel " step,  you can modify the panel.csv created to choose which markers you want to use ofr the Mesmer segmentation (we advice to not use the markers that will be used for the Cellpose segmentation). 
+After this step,  you can modify the panel.csv created to choose which markers you want to use ofr the Mesmer segmentation (we advice to not use the markers that will be used for the Cellpose segmentation). 
 
- Convert your images: steinbock preprocess imc images --hpf 50
+ Convert your images: ```steinbock preprocess imc images --hpf 50```
 
 
 For the Object Segmentation, we used the DeepCell method.
@@ -45,14 +45,14 @@ Follow the instricutions in the Cellpose documentation : https://cellpose.readth
 In your coda virtual env, use Cellpose command line to segment your images (the ones created by merging markers or just the channel you want to use), documentation : https://cellpose.readthedocs.io/en/latest/cli.html
 
 For reference we used cyto2 model, without the nuclear information (only the cytoplasmic channel, creating by merging CD68 and CD163 channel in our case). For the parameters: diameter 17.0, cellprob_thershold -2.0 and flow_thershold 2.0
-We recommand to try different parameters, if you have manually segmented ilages (reference) you can evaluate the results of the Cellpose segmentation using the stardist.matching function to compute F1-score, Precision, Recal... notebook ??
+We recommand to try different parameters, if you have manually segmented images (reference) you can evaluate the results of the Cellpose segmentation using the stardist.matching function to compute F1-score, Precision, Recal... notebook ??
 
 
 ### Optional: Cellpose masks trimming 
 
 Optional: if when you visualize the masks on your images*, you think the cells are too big you can use this code to trim all the cells by x cells (again in you have manually annotated image you can use metrics to determine by how many you should trim your cells) --> code rognage  
 
- To visualize the masks on your ImageJ, you can open your image and the masks in ImageJ, then using the BIOP package transfrom the masks into ROI and display the ROIs on your image.  BIOP plugin -> Image Analysis -> ROIs -> Label Images to ROIs and add the created ROIs  
+ To visualize the masks on your ImageJ, you can open your image and the masks in ImageJ, then using the BIOP package transfrom the masks into ROI and display the ROIs on your image.  ```BIOP plugin -> Image Analysis -> ROIs -> Label Images to ROIs and add the created ROIs  ```
 
 ## Merging Mesmer and Cellpose masks 
 
