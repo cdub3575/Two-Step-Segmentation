@@ -11,7 +11,9 @@ To install Steinbock, please refer to the website: https://bodenmillergroup.gith
 
 ### Docker usage
 
-Follow the Steinbock instructions. Create the pannel : steinbock preprocess imc panel
+Follow the Steinbock instructions. Create the pannel : 
+```steinbock preprocess imc panel```
+
 After the "steinbock preprocess imc panel " step,  you can modify the panel.csv created to choose which markers you want to use ofr the Mesmer segmentation (we advice to not use the markers that will be used for the Cellpose segmentation). 
 
  Convert your images: steinbock preprocess imc images --hpf 50
