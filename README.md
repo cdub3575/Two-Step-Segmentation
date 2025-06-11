@@ -68,20 +68,10 @@ Make sure your new masks from the merging are in a folder named masks, so the ST
 
 ## Extract individual cell informations  
 
+We go back to using the Steinbock docker. You should have a folder contining a img folder, the panel.csv and the images.csv created by Steinbock and a masks folder containing the masks created by merging the Cellpose and Mesmer segmentation. 
 
-
- Object measurement 
-
-steinbock measure intensities 
-
-steinbock measure regionprops 
-
-steinbock measure neighbors --type expansion --dmax 4 
-
- 
-
-End of Steinbock 
-
- 
+Do the step in "Object measurement" : https://bodenmillergroup.github.io/steinbock/latest/cli/measurement/ to create all the needed folders (regionprops, intensities, neighbors)
 
 ## ImcRtools to analyse 
+
+We used the R package IMC Rtools to analyze the results of the segmentation : https://bodenmillergroup.github.io/IMCDataAnalysis/index.html 
