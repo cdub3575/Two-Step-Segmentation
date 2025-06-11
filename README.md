@@ -2,7 +2,7 @@
 
  
 
-## Install Docker following instructions, we then use the CLI usage 
+### Install Docker following instructions, we then use the CLI usage 
 
 steinbock preprocess imc panel 
 
