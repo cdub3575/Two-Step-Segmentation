@@ -28,13 +28,13 @@ Once the masks from Mesmer are created, we then have th create the masks for the
 
 ### Create a conda virtual environment and install Cellpose in it. 
 
-Our environment: Python 3.9.20 and Cellpose 3.0 (add a yml ????) 
+Our environment: Python 3.9.20 and Cellpose 3.0 
 
 ## Cellpose Segmentation 
 
  ### Image Pre-processing
 
-If you want to create a new marker by merging min-max normalized markers : code ...
+If you want to create a new marker by merging min-max normalized markers : code Normalizing_Merging_Channels.py
 
 ### Optional: fine-tuning of a pre-trained Cellpos model 
 
@@ -47,26 +47,20 @@ In your coda virtual env, use Cellpose command line to segment your images (the 
 For reference we used cyto2 model, without the nuclear information (only the cytoplasmic channel, creating by merging CD68 and CD163 channel in our case). For the parameters: diameter 17.0, cellprob_thershold -2.0 and flow_thershold 2.0
 We recommand to try different parameters, if you have manually segmented images (reference) you can evaluate the results of the Cellpose segmentation using the stardist.matching function to compute F1-score, Precision, Recal... notebook ??
 
+### Metrics to evaluate the quality of the segmentation
+
+If you want to compute metrics (F1-score, Precision, Recall) for different IoU threshold to compare different segmentation methods. You do need to have manually segmented data to use as Ground Truth to compute the metrics.
 
 ### Optional: Cellpose masks trimming 
 
-Optional: if when you visualize the masks on your images*, you think the cells are too big you can use this code to trim all the cells by x cells (again in you have manually annotated image you can use metrics to determine by how many you should trim your cells) --> code rognage  
+Optional: if when you visualize the masks on your images*, you think the cells are too big you can use this code to trim all the cells by x cells (again in you have manually annotated image you can use metrics to determine by how many you should trim your cells) : code Trimming.py
 
  To visualize the masks on your ImageJ, you can open your image and the masks in ImageJ, then using the BIOP package transfrom the masks into ROI and display the ROIs on your image.  ```BIOP plugin -> Image Analysis -> ROIs -> Label Images to ROIs and add the created ROIs  ```
 
 ## Merging Mesmer and Cellpose masks 
 
-Change the name of the “masks” folder into masks_Mesmer 
-
-Put in the same repositeroy the folder with the Cellpose masks  
-
-You can choose the thershold you want for the maximum overlap allowed to keep a cell from Mesmer whan you add a Cellpose masks on top. 
-
-
-If you do multiple rounds of Cellpose you can add them to the Mesmer into a specfic order in case there is overlap between the Cellpose masks.  
-
-Make sure your new masks from the merging are in a folder named masks, so the STeinbock pipeline will extract the information on the cell based level from these masks.  
-
+Code Merging_masks.py , originally made to just merge a Cellpose and a Mesmer masks but you can use it to merge several Cellpose rounds.
+Make sure to save the new masks in in folder name "masks".
 
 ## Extract individual cell informations  
 
