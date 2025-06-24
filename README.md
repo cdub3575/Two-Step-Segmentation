@@ -45,7 +45,7 @@ Follow the instricutions in the Cellpose documentation : https://cellpose.readth
 In your coda virtual env, use Cellpose command line to segment your images (the ones created by merging markers or just the channel you want to use), documentation : https://cellpose.readthedocs.io/en/latest/cli.html
 
 For reference we used cyto2 model, without the nuclear information (only the cytoplasmic channel, creating by merging CD68 and CD163 channel in our case). For the parameters: diameter 17.0, cellprob_thershold -2.0 and flow_thershold 2.0
-We recommand to try different parameters, if you have manually segmented images (reference) you can evaluate the results of the Cellpose segmentation using the stardist.matching function to compute F1-score, Precision, Recal... notebook ??
+We recommand to try different parameters, if you have manually segmented images (reference) you can evaluate the results of the Cellpose segmentation using the stardist.matching function to compute F1-score, Precision, Recal... code Metrics.py
 
 ### Metrics to evaluate the quality of the segmentation
 
