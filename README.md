@@ -60,7 +60,7 @@ Optional: if when you visualize the masks on your images*, you think the cells a
 ## Merging Mesmer and Cellpose masks 
 
 Code Merging_masks.py , originally made to just merge a Cellpose and a Mesmer masks but you can use it to merge several Cellpose rounds.
-Make sure to save the new masks in in folder name "masks".
+Make sure to save the new masks in in folder name "masks". We used a threshold of 0.5, that can be adjusted by the user. 
 
 ## Extract individual cell informations  
 
