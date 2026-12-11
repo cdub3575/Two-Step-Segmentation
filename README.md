@@ -7,7 +7,7 @@
 
 We used the Docker Steinbock to perform the segmentation with Mesmer algorithm.
 To install Steinbock, please refer to the website: https://bodenmillergroup.github.io/steinbock/latest/install-docker/ 
-
+We used Steinbock version 0.16.1
 
 ### Docker usage
 
@@ -71,3 +71,4 @@ Do the step in "Object measurement" : https://bodenmillergroup.github.io/steinbo
 ## ImcRtools to analyse 
 
 We used the R package IMC Rtools to analyze the results of the segmentation : https://bodenmillergroup.github.io/IMCDataAnalysis/index.html 
+We used R version 4.3.2 and IMC Rtools version 1.8.0
